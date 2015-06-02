@@ -1,5 +1,3 @@
-Welcome to the BrowserBasedBash wiki!
-
 ### Description
 
 Relatively simple base design for a browser based server access. Much still needs to be done. As it stands, the project
