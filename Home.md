@@ -5,4 +5,4 @@ allows creation, reading, and updating of scripts to be run by the server under 
 user is treated as any regular user of the server who had physical access. 
 
 * [[ Methodology  Design:  Linux ]]
-* [[ Methodology Design: PHP ]]
+* [[ Methodology Design:  PHP ]]
